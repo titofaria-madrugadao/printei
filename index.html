@@ -140,8 +140,13 @@ a.tile:hover{transform:rotate(-1.5deg)}
 @media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px}
 .dc{flex:0 0 clamp(260px,30%,330px);scroll-snap-align:start;background:var(--card);border:1.5px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
-.dimg{height:170px;display:grid;place-items:center;position:relative}
+.dimg{height:170px;display:grid;place-items:center;position:relative;overflow:hidden}
 .dimg svg.ico{width:96px;height:96px}
+.dimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.dimg figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:rgba(12,8,9,.72);color:#F0E8DB;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.emb{background:var(--breu);display:flex;justify-content:center}
+.emb iframe{display:block;width:100%;max-width:340px;border:0;background:#fff}
+.emb-tt iframe{height:575px}.emb-ig iframe{height:620px}
 .dbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
 .dbody p{font-size:15px}
 .why b{font-weight:800}
@@ -189,7 +194,19 @@ let lista=[],ed=null;
 const fmtData=d=>{const[y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})};
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2000)};
 const links=ls=>(ls||[]).length?`<div class="links">${ls.map(l=>`<a href="${url(l.url)}" target="_blank" rel="noopener">${esc(l.rotulo)}</a>`).join('')}</div>`:'';
-const media=(tipo,t,u,icon,cls)=>`<div class="dimg ${cls}">${ico(icon)}</div>`;
+/* imagem opcional: {url, alt, credito}; sem imagem, fica o ícone */
+const media=(tipo,t,u,icon,cls,img)=>img&&/^https:\/\//.test(img.url||'')
+ ?`<figure class="dimg ${cls}" style="margin:0"><img src="${esc(img.url)}" alt="${esc(img.alt||t)}" loading="lazy">${img.credito?`<figcaption>${esc(img.credito)}</figcaption>`:''}</figure>`
+ :`<div class="dimg ${cls}">${ico(icon)}</div>`;
+/* vídeo de referência opcional: {servico:'tiktok'|'instagram', url} */
+const emb=e=>{
+ if(!e||!/^https:\/\//.test(e.url||''))return '';
+ let m;
+ if((m=e.url.match(/tiktok\.com\/.*video\/(\d+)/)))return `<div class="emb emb-tt"><iframe src="https://www.tiktok.com/embed/v2/${m[1]}" loading="lazy" allow="encrypted-media; fullscreen" allowfullscreen title="Vídeo de referência no TikTok"></iframe></div>`;
+ if((m=e.url.match(/instagram\.com\/(reel|p|tv)\/([\w-]+)/)))return `<div class="emb emb-ig"><iframe src="https://www.instagram.com/${m[1]}/${m[2]}/embed" loading="lazy" allowfullscreen title="Vídeo de referência no Instagram"></iframe></div>`;
+ return '';
+};
+const big=(img,tipo,t,u,icon,cls)=>media(tipo,t,u,icon,cls,img).replace('class="dimg','style="height:100%;min-height:220px;margin:0" class="dimg');
 
 const R={
 inicio(){
@@ -203,22 +220,22 @@ inicio(){
    <a class="tile c-azul" href="#mood">${ico('i-pal')}<b>Mood</b><span>${esc(m.tema)}</span></a>
   </div></div>
  <div class="head"><h2>O que merece atenção</h2><div class="navb"><button data-rail="-1" aria-label="Anterior">‹</button><button data-rail="1" aria-label="Próximo">›</button></div></div>
- <div class="rail" id="rail" tabindex="0" aria-label="Destaques da semana">${ed.destaques.map(d=>`<article class="dc">${media('Destaque',d.titulo,d.links?.[0]?.url,TAGI[d.tag]||'i-lua',TAGC[d.tag]||'c-azul')}<div class="dbody"><span class="chip" style="align-self:start">${esc(d.tag)}</span><h3>${esc(d.titulo)}</h3><p>${esc(d.texto)}</p><p class="why"><b>Por que importa:</b> ${esc(d.importa)}</p>${links(d.links)}</div></article>`).join('')}</div>
+ <div class="rail" id="rail" tabindex="0" aria-label="Destaques da semana">${ed.destaques.map(d=>`<article class="dc">${media('Destaque',d.titulo,d.links?.[0]?.url,TAGI[d.tag]||'i-lua',TAGC[d.tag]||'c-azul',d.imagem)}<div class="dbody"><span class="chip" style="align-self:start">${esc(d.tag)}</span><h3>${esc(d.titulo)}</h3><p>${esc(d.texto)}</p><p class="why"><b>Por que importa:</b> ${esc(d.importa)}</p>${links(d.links)}</div></article>`).join('')}</div>
  <div class="bento" style="margin-top:14px"><article class="card s12 fill c-breu split"><div><h2>Receba o Printei no seu e-mail</h2><p>Toda sexta, o melhor da semana: o que merece atenção, as trends, uma campanha, uma marca e um mood pra levar pro próximo job.</p><div class="acts"><a class="btn" style="border-color:var(--luar)" href="${SUB}" target="_blank" rel="noopener">Assinar de graça</a></div></div>${ico('i-lua')}</article></div>`;
 },
 trends(){
  const t=ed.trends;
- const col=(nome,arr,cls)=>arr.map(x=>`<article class="dc s4">${media('Trend',x.nome,x.url,nome==='Instagram'?'i-cel':'i-rel',cls)}<div class="dbody"><span class="chip" style="align-self:start">${nome}</span><h3>${esc(x.nome)}</h3><p>${esc(x.oque)}</p><p><b>Como usar:</b> ${esc(x.uso)}</p><div class="links"><a href="${url(x.url)}" target="_blank" rel="noopener">Referência (${esc(x.fonte)})</a></div></div></article>`).join('');
+ const col=(nome,arr,cls)=>arr.map(x=>`<article class="dc s4">${emb(x.embed)||media('Trend',x.nome,x.url,nome==='Instagram'?'i-cel':'i-rel',cls,x.imagem)}<div class="dbody"><span class="chip" style="align-self:start">${nome}</span><h3>${esc(x.nome)}</h3><p>${esc(x.oque)}</p>${x.uso?`<p><b>Como usar:</b> ${esc(x.uso)}</p>`:''}<div class="links">${x.url?`<a href="${url(x.url)}" target="_blank" rel="noopener">Referência${x.fonte?` (${esc(x.fonte)})`:''}</a>`:''}${x.embed&&x.embed.url?`<a href="${url(x.embed.url)}" target="_blank" rel="noopener">Abrir o vídeo</a>`:''}</div></div></article>`).join('');
  return `<div class="bento"><article class="card s12 fill c-brasa split"><div><span class="chip">Semana de ${esc(fmtData(ed.data))}</span><h1>Trends da semana</h1><p>${esc(t.intro)}</p></div>${ico('i-cel')}</article></div>
- <div class="head"><h2>Instagram</h2></div><div class="bento" style="grid-auto-rows:1fr">${col('Instagram',t.instagram,'c-poste')}</div>
+ <div class="head"><h2>Instagram</h2></div><div class="bento">${col('Instagram',t.instagram,'c-poste')}</div>
  <div class="head"><h2>TikTok</h2></div><div class="bento">${col('TikTok',t.tiktok,'c-azul')}</div>
- <div class="bento" style="margin-top:14px"><article class="card s12"><h3>Radar de sons e hashtags</h3><ul class="list">${t.radar.map(r=>`<li>${esc(r.texto)} <a href="${url(r.url)}" target="_blank" rel="noopener">Fonte</a></li>`).join('')}</ul></article></div>`;
+ ${(t.radar||[]).length?`<div class="bento" style="margin-top:14px"><article class="card s12"><h3>Radar de sons e hashtags</h3><ul class="list">${t.radar.map(r=>`<li>${esc(r.texto)} <a href="${url(r.url)}" target="_blank" rel="noopener">Fonte</a></li>`).join('')}</ul></article></div>`:''}`;
 },
 campanha(){
  const c=ed.campanha,max=Math.max(...c.alcance.serie.map(s=>s.valor));
  return `<div class="bento">
   <article class="card s8 fill c-poste"><p class="kick">A Campanha, lançada em ${esc(c.lancamento)}</p><h1 class="bigt">${esc(c.marca)} ${esc(c.nome)}</h1><p class="quote" style="margin-top:18px">“${esc(c.frase)}”</p><p style="font-weight:700;font-size:14px">${esc(c.frase_autor)}</p></article>
-  <article class="card s4 fill" style="padding:0;overflow:hidden">${media('Campanha',c.marca+' '+c.nome,c.links[0].url,'i-meg','c-azul').replace('class="dimg','style="height:100%;min-height:220px" class="dimg')}</article>
+  <article class="card s4 fill" style="padding:0;overflow:hidden">${big(c.imagem,'Campanha',c.marca+' '+c.nome,c.links[0].url,'i-meg','c-azul')}</article>
   <article class="card s6"><h3>Contexto</h3><p>${esc(c.contexto)}</p><h3 style="margin-top:16px">A ideia</h3><p>${esc(c.ideia)}</p></article>
   <article class="card s6 fill c-breu"><h3>${esc(c.alcance.titulo)}</h3><div class="bars">${c.alcance.serie.map(s=>`<div class="bar"><span>${esc(s.ano)}</span><i style="width:${Math.max(20,s.valor/max*100)}%">${esc(s.valor)} mi</i></div>`).join('')}</div><p style="font-size:13px;opacity:.85">${esc(c.alcance.nota)}</p></article>
   <article class="card s12"><h3>Como foi feita</h3><ul class="list">${c.execucao.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></article>
@@ -232,7 +249,7 @@ logo(){
  const l=ed.logo;
  return `<div class="bento">
   <article class="card s8 fill c-mata"><p class="kick">Logo a boa! Apresentada em ${esc(l.lancamento)}</p><h1 class="bigt">${esc(l.marca)}</h1><p>${esc(l.resumo)}</p><p style="font-weight:700">Assinatura: ${esc(l.autoria)}</p></article>
-  <article class="card s4 fill" style="padding:0;overflow:hidden">${media('Marca',l.marca,l.links[0].url,'i-est','c-poste').replace('class="dimg','style="height:100%;min-height:220px" class="dimg')}</article>
+  <article class="card s4 fill" style="padding:0;overflow:hidden">${big(l.imagem,'Marca',l.marca,l.links[0].url,'i-est','c-poste')}</article>
   <article class="card s12 fill c-azul"><h3>Linha do tempo</h3><div class="tl">${l.linha.map(x=>`<div><b>${esc(x.ano)}</b>${esc(x.texto)}</div>`).join('')}</div></article>
   <article class="card s6"><span class="chip">Antes</span><p style="margin:0">${esc(l.antes)}</p></article>
   <article class="card s6"><span class="chip">Depois</span><p style="margin:0">${esc(l.depois)}</p></article></div>
@@ -250,7 +267,7 @@ mood(){
   <h3 style="margin-top:18px">Paleta ${esc(p.nome)}</h3>
   <div class="sws">${p.cores.map(c=>`<button class="sw" data-hex="${esc(c.hex)}" style="background:${esc(c.hex)};color:${tx(c.hex)}" aria-label="Copiar ${esc(c.hex)}"><span>${esc(c.nome)}</span><span>${esc(c.hex)}</span></button>`).join('')}</div>
   <p class="note">${esc(p.nota)} Toque numa cor pra copiar o código.</p></article></div>
- <div class="bento" style="margin-top:14px">${m.cards.map((c,i)=>`<article class="dc s4">${media('Mood',c.titulo,c.url,['i-pal','i-lamp','i-cel','i-est','i-rel','i-graf'][i%6],cls[i%6])}<div class="dbody"><span class="chip" style="align-self:start">${esc(c.area)}</span><h3>${esc(c.titulo)}</h3><p>${esc(c.texto)}</p><p><b>Dica:</b> ${esc(c.dica)}</p><div class="links"><a href="${url(c.url)}" target="_blank" rel="noopener">Ver referência</a></div></div></article>`).join('')}</div>`;
+ <div class="bento" style="margin-top:14px">${m.cards.map((c,i)=>`<article class="dc s4">${media('Mood',c.titulo,c.url,['i-pal','i-lamp','i-cel','i-est','i-rel','i-graf'][i%6],cls[i%6],c.imagem)}<div class="dbody"><span class="chip" style="align-self:start">${esc(c.area)}</span><h3>${esc(c.titulo)}</h3><p>${esc(c.texto)}</p><p><b>Dica:</b> ${esc(c.dica)}</p><div class="links"><a href="${url(c.url)}" target="_blank" rel="noopener">Ver referência</a></div></div></article>`).join('')}</div>`;
 },
 arquivo(){
  return `<div class="bento"><article class="card s12 fill c-azul split"><div><h1>Arquivo</h1><p>Todas as edições do Printei. Cada uma continua inteira, com trends, campanha, marca e mood da semana.</p></div>${ico('i-rel')}</article>
