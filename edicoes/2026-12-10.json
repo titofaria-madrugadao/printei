@@ -1,0 +1,414 @@
+{
+  "data": "2026-12-10",
+  "numero": 1,
+  "ticker": [
+    "YouTube tira música 100% IA da conta das assinaturas",
+    "Tidal começa a remover faixas feitas só por IA",
+    "Instagram segura IA realista sem rótulo",
+    "ChatGPT testa agentes patrocinados com sete marcas no Brasil",
+    "Nano Banana 3 separa a imagem em camadas",
+    "Vivo usa Epitáfio pra pedir menos tela",
+    "Wrapped 2026 deixa a IA fora das histórias",
+    "Insomnia Cookies põe uma mordida de verdade no logo"
+  ],
+  "manchete": "Feito por gente virou selo de qualidade",
+  "resumo": [
+    "Quanto mais a IA aparece, mais vale mostrar quem fez. Na mesma semana, o YouTube tirou a música 100% IA da divisão do dinheiro das assinaturas, o Tidal começou a remover esse tipo de faixa e o Instagram passou a segurar a recomendação de imagem realista sem rótulo.",
+    "Isso não quer dizer que a IA recuou. Ela virou balconista, com sete marcas testando agentes patrocinados no ChatGPT brasileiro, e virou ferramenta de ajuste fino, com o Nano Banana 3 separando a imagem em camadas. O que mudou foi o lugar dela: nos bastidores pode, no lugar do autor pega mal.",
+    "As marcas já entenderam o clima. Sonho de Valsa defende o amor sem chatbot, a Vivo pede pra guardar o celular, o Spotify fez um Wrapped sem IA nas histórias e a Insomnia Cookies trocou o desenho do logo pela foto de um cookie mordido."
+  ],
+  "destaques": [
+    {
+      "tag": "IA",
+      "titulo": "YouTube e Tidal fecham a torneira da música 100% IA",
+      "texto": "No dia 4, o YouTube anunciou que faixas feitas inteiramente por IA saem da divisão de receita das assinaturas. Elas ainda podem ganhar com anúncio, mas perdem espaço nas recomendações, e músicas em que a IA tem papel relevante recebem rótulo. O Tidal foi além: desde o dia 9, recusa e remove faixas geradas só por IA. A empresa diz ter marcado cerca de 27 milhões delas, 6,3% do catálogo. Música feita com ajuda de IA continua valendo.",
+      "importa": "Autoria humana passou a ter valor de mercado, e precisa aparecer. Estúdio, ensaio, rascunho e erro de gravação deixam de ser sobra e viram prova.",
+      "links": [
+        {
+          "rotulo": "Dexerto: as regras do YouTube",
+          "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"
+        },
+        {
+          "rotulo": "Tidal: o anúncio oficial",
+          "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+        }
+      ]
+    },
+    {
+      "tag": "Redes",
+      "titulo": "Instagram segura a recomendação de IA realista sem rótulo",
+      "texto": "Desde 2 de dezembro, imagem, vídeo e áudio realistas feitos com IA e sem aviso deixam de ser recomendados pra públicos novos. Quem repete a prática pode perder a recomendação da conta inteira. O app avisa antes de publicar quando o arquivo traz sinais de IA. Cartoon, animação e ajustes pequenos ficam de fora, e a Meta diz que o rótulo em si não derruba a entrega.",
+      "importa": "O risco está em esconder, não em usar. Vale pôr uma linha nova no checklist de publicação: tem IA realista aqui? Então o rótulo sai ligado.",
+      "links": [
+        {
+          "rotulo": "MediaNama: as novas regras",
+          "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+        }
+      ]
+    },
+    {
+      "tag": "IA",
+      "titulo": "O anúncio que conversa: ChatGPT testa agentes patrocinados no Brasil",
+      "texto": "Nestlé, Electrolux, Bradesco, Bradesco Seguros, Magazine Luiza, Volkswagen e Localiza são as primeiras marcas a testar o formato no país. O agente puxa conversa e tira dúvidas de compra, como a tarifa de uma conta ou a diferença entre dois modelos de eletrodoméstico. Vem identificado como anúncio, separado da resposta comum, e aparece nos planos Free e Go.",
+      "importa": "Quando o anúncio vira conversa, alguém precisa escrever a personalidade, as respostas e os limites dele. Tom de voz deixa de ser página de manual e passa a atender o público.",
+      "links": [
+        {
+          "rotulo": "Meio & Mensagem: o teste no Brasil",
+          "url": "https://www.meioemensagem.com.br/midia/chatgpt-testa-agentes-patrocinados-com-7-marcas-no-brasil"
+        }
+      ]
+    },
+    {
+      "tag": "Criação",
+      "titulo": "Nano Banana 3 devolve o ajuste fino pra quem cria",
+      "texto": "O novo modelo de imagem do Google, lançado no dia 8, separa a cena em camadas e deixa mexer num objeto sem refazer o resto. Dá pra trocar a cor de um item ou a fonte de um texto, gerar com fundo transparente e exportar em SVG. Ele está no app do Gemini e na Busca, e também em ferramentas como Adobe e Figma. Toda imagem sai com a marca d'água SynthID.",
+      "importa": "A imagem de IA deixa de ser um bilhete de loteria e vira material de trabalho. Com camada na mão, volta a contar o olho de quem decide o que fica e o que sai.",
+      "links": [
+        {
+          "rotulo": "TechCrunch: o lançamento",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+        }
+      ]
+    },
+    {
+      "tag": "Campanha",
+      "titulo": "Sonho de Valsa diz que o amor não é inteligente nem artificial",
+      "texto": "A campanha de fim de ano, criada pela David a partir de um conceito da Ogilvy Índia, questiona o uso de IA nos assuntos do coração. E traz pesquisa própria com 1.500 brasileiros que já pediram conselho amoroso a uma IA. Nesse grupo, 25,7% têm a tecnologia como principal confidente sobre sentimentos, à frente dos amigos (21,9%) e do parceiro (17,5%).",
+      "importa": "Pesquisa própria dá assunto à campanha além do filme. Só repare na amostra antes de citar: o número fala de quem já usa IA pra isso, não do Brasil inteiro.",
+      "links": [
+        {
+          "rotulo": "Meio & Mensagem: a campanha e a pesquisa",
+          "url": "https://www.meioemensagem.com.br/comunicacao/sonho-de-valsa-questiona-uso-de-ia-nas-relacoes-amorosas"
+        }
+      ]
+    },
+    {
+      "tag": "Campanha",
+      "titulo": "Vivo usa Epitáfio, dos Titãs, pra pedir menos tela",
+      "texto": "No filme de fim de ano da operadora, as pessoas estão tão grudadas no celular que não percebem o que acontece em volta. Quando a música toca, guardam o aparelho e voltam a olhar pro lado. A criação é da Africa Creative com Dulcidio Caldeira e Gutto, que assina a direção, e continua a plataforma Tem Tempo Pra Tudo.",
+      "importa": "Uma empresa de telefonia pedindo pra largar o telefone é uma contradição que faz conversa. E a canção que todo mundo sabe de cor já entrega metade do roteiro.",
+      "links": [
+        {
+          "rotulo": "Meio & Mensagem: a campanha",
+          "url": "https://www.meioemensagem.com.br/comunicacao/com-epitafio-vivo-convida-a-viver-fora-das-telas"
+        }
+      ]
+    }
+  ],
+  "trends": {
+    "intro": "Os formatos da semana que funcionam melhor com gente de verdade: arquivo pessoal, bastidor e um pouco de vergonha alheia.",
+    "instagram": [
+      {
+        "nome": "Morango cravejado",
+        "oque": "A sobremesa que o TikTok apontou como a tendência número 1 do Brasil em 2026 segue ganhando versões novas nos Reels, de confeitaria de bairro a perfil de receita. Funciona como formato: mostrar a sua versão do hit do ano.",
+        "uso": "Confeitaria, café e bar entram com a receita; marca de outro ramo pode brincar de \"cravejar\" o próprio produto.",
+        "url": "https://www.instagram.com/reel/Dc1yW3ptLax/",
+        "fonte": "Reels, Brasil",
+        "embed": {
+          "servico": "instagram",
+          "url": "https://www.instagram.com/reel/Dc1yW3ptLax/"
+        }
+      },
+      {
+        "nome": "Peão Todo Tatuado na retrospectiva",
+        "oque": "A música mais tocada do TikTok Brasil em 2026 já nasceu como trend: o público pegou o áudio pra dancinha e transição antes mesmo do lançamento. Agora, no fim do ano, o agrofunk vira trilha de retrospectiva.",
+        "uso": "Bom pra quem tem público do interior, evento, rodeio ou marca com sotaque: o ano em cortes rápidos, no ritmo do refrão. Conta comercial deve conferir se o áudio está liberado.",
+        "url": "https://www.instagram.com/reel/DcWObBJxsoS/",
+        "fonte": "Reels, Brasil",
+        "embed": {
+          "servico": "instagram",
+          "url": "https://www.instagram.com/reel/DcWObBJxsoS/"
+        }
+      },
+      {
+        "nome": "O sol é o mesmo",
+        "oque": "Foto de infância ao lado de uma atual, mostrando como a paixão de criança virou o trabalho de hoje. O áudio é Time, do Pink Floyd.",
+        "uso": "História de origem em poucos segundos, boa pra quem fundou a marca ou vive da própria arte, e fácil de trazer pra cá com foto de álbum de família. Conta comercial deve conferir se a música está liberada.",
+        "url": "https://www.later.com/blog/instagram-reels-trends",
+        "fonte": "Later, 4 dez (de fora, pra inspirar)",
+        "embed": {
+          "servico": "instagram",
+          "url": "https://www.instagram.com/reel/DfvqXiWgPat/?utm_source=ig_embed&ig_rid=Azp2YK7OU2mMHPp8fP0yI2j"
+        }
+      }
+    ],
+    "tiktok": [
+      {
+        "nome": "Funk do Bounce: cancelado",
+        "oque": "A versão slowed do \"Funk do Bounce\" está entre os sons mais usados no TikTok brasileiro nos últimos sete dias, com mais de 1,3 milhão de vídeos. O formato é simples: uma legenda curta de reação em cima do áudio, como o vídeo \"Nevou cancelado\", que passou de 47 milhões de visualizações.",
+        "uso": "Dá pra cancelar qualquer coisa do seu nicho: o briefing de última hora, a reunião que podia ser e-mail, o show que choveu.",
+        "url": "https://www.tiktok.com/@marciowcampos/video/7688479918841171221",
+        "fonte": "TikTok, Brasil",
+        "embed": {
+          "servico": "tiktok",
+          "url": "https://www.tiktok.com/@marciowcampos/video/7688479918841171221"
+        }
+      },
+      {
+        "nome": "I'm With You",
+        "oque": "Alguém dublando \"I'm With You\", da Avril Lavigne, com toda a calma do mundo enquanto o caos acontece em volta, igualzinho ao clipe de 2002. A trend pegou tanto que a própria Avril e a Charli XCX entraram na brincadeira.",
+        "uso": "O bastidor também é palco, formato bom é aquele que o público consegue copiar e nostalgia só funciona quando conversa com o presente. Toda marca tem um caos que merece virar clipe.",
+        "url": "https://www.tiktok.com/@boymarinho/video/7708152651883498804",
+        "fonte": "TikTok (de fora, pra inspirar)",
+        "embed": {
+          "servico": "tiktok",
+          "url": "https://www.tiktok.com/@boymarinho/video/7708152651883498804"
+        }
+      },
+      {
+        "nome": "Novelinha em capítulos",
+        "oque": "Clipes curtos com cara de novela, com reviravolta e cara de espanto no final, estão entre os mais vistos do TikTok no Brasil nesta semana, e #novelas e #drama aparecem entre as hashtags mais usadas por aqui.",
+        "uso": "Vira série de bastidor: o cliente que sumiu, a entrega que quase não saiu, o ensaio que deu errado. Termine cada capítulo com gancho pro próximo.",
+        "url": "https://www.tiktok.com/@brenooficiall_/video/7704748603381796103",
+        "fonte": "TikTok, Brasil",
+        "embed": {
+          "servico": "tiktok",
+          "url": "https://www.tiktok.com/@brenooficiall_/video/7704748603381796103"
+        }
+      }
+    ],
+    "radar": [
+      {
+        "texto": "Na Virlo, o gancho de suspense e o do tipo \"POV\" empatam na frente: cerca de um em cada três vídeos com essas aberturas bate a marca de viralidade da plataforma.",
+        "url": "https://virlo.ai/trending-on-tiktok-this-week"
+      },
+      {
+        "texto": "\"Prompt para foto anos 80\" lidera as buscas sobre IA que mais cresceram no Google Brasil em 2026. Na mesma lista aparece \"Prompt para não mudar o rosto\".",
+        "url": "https://mundodomarketing.com.br/copa-do-mundo-eleicoes-e-ia-ditaram-as-buscas-dos-brasileiros-no-google-em-2026"
+      },
+      {
+        "texto": "No TikTok Brasil, Peão Todo Tatuado, de Jeninho e Mariana Fagundes, foi a música mais popular do ano, e o morango cravejado liderou as trends.",
+        "url": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7549441-veja-os-rankings-de-assuntos-que-dominaram-o-tiktok-em-2026.html"
+      }
+    ]
+  },
+  "campanha": {
+    "marca": "Spotify",
+    "nome": "Wrapped 2026",
+    "lancamento": "2 de dezembro de 2026",
+    "frase": "Esta não é uma apresentação pra assistir sentado: você dirige o carro.",
+    "frase_autor": "Marc Hazan, Spotify, à Fast Company (tradução livre)",
+    "contexto": "Em 2024, o Wrapped pôs a IA no centro, com direito a podcast de apresentadores artificiais, e deixou de fora gêneros e álbuns favoritos. O público reclamou, e muito. Em 2025, o Spotify pisou no freio e foi buscar inspiração em fita cassete, CD e vinil. Em 2026, completou a virada: nenhuma das histórias de dados usa IA.",
+    "ideia": "Transformar o dado de escuta em jogo. Em vez de assistir a uma sequência de telas, a pessoa passa no próprio ritmo, coleciona, confere e compara com os amigos.",
+    "execucao": [
+      "Interface que responde à música e ao dedo, com o gesto de deslizar do TikTok e dos Reels.",
+      "Álbuns favoritos numa caixa de vinil e artistas em cartinhas colecionáveis.",
+      "Um recibo que mostra a conta por trás das listas.",
+      "O lugar que combina com a sua escuta, em cenas filmadas em locação, não geradas por IA.",
+      "Uma espécie de gêmeo musical: alguém, em qualquer canto do mundo, com perfil de escuta parecido com o seu.",
+      "A Festinha da Retrospectiva, jogo entre amigos que agora cada um pode jogar na sua hora."
+    ],
+    "alcance": {
+      "titulo": "Pessoas que interagiram com o Wrapped",
+      "nota": "Em milhões. O dado de 2025 é \"mais de 300 milhões\", com mais de 630 milhões de compartilhamentos. Fonte: Spotify, via Fast Company.",
+      "serie": [
+        {
+          "ano": "2020",
+          "valor": 90
+        },
+        {
+          "ano": "2022",
+          "valor": 156
+        },
+        {
+          "ano": "2024",
+          "valor": 245
+        },
+        {
+          "ano": "2025",
+          "valor": 300
+        }
+      ]
+    },
+    "numeros": [
+      {
+        "valor": "Zero",
+        "rotulo": "histórias de dados feitas com IA na edição de 2026"
+      },
+      {
+        "valor": "MC Ryan SP",
+        "rotulo": "artista mais ouvido no Spotify Brasil em 2026"
+      },
+      {
+        "valor": "15+",
+        "rotulo": "times de olho em falhas e reações na semana de estreia"
+      }
+    ],
+    "carona": "No Brasil, a retrospectiva também saiu da tela: o Spotify marcou um show exclusivo do rapper BK' pra fãs engajados, no dia 4 de dezembro. É o dado de escuta virando encontro.",
+    "roubar": [
+      {
+        "titulo": "A pessoa é a mídia",
+        "texto": "O Wrapped entrega a cada pessoa um conteúdo sobre si, pronto pra postar. Toda marca com dado de uso tem uma retrospectiva escondida."
+      },
+      {
+        "titulo": "Crítica é briefing",
+        "texto": "O que irritou em 2024 saiu, e o que fez falta voltou. Ouvir a reclamação e responder no produto vale mais que nota de esclarecimento."
+      },
+      {
+        "titulo": "Mostre a conta",
+        "texto": "O recibo explica de onde veio a lista. Num ano de desconfiança com conteúdo automático, transparência também é parte da graça."
+      }
+    ],
+    "links": [
+      {
+        "rotulo": "Fast Company: por dentro do design",
+        "url": "https://fastcompany.com/91650768/spotify-wrapped-2026-inside-the-design"
+      },
+      {
+        "rotulo": "Mundo do Marketing: os destaques no Brasil",
+        "url": "https://mundodomarketing.com.br/spotify-transforma-dados-de-escuta-em-experiencia-hiperpersonalizada-no-wrapped-2026"
+      }
+    ],
+    "imagem": {
+      "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/baf1b845-1e24-434c-a94e-219228b70dcf/Spotify_Wrapped.webp?t=1796942688",
+      "alt": "Telas do Spotify Wrapped 2026"
+    }
+  },
+  "logo": {
+    "marca": "Insomnia Cookies",
+    "autoria": "&Walsh, com fotos de Henry Hargreaves",
+    "lancamento": "9 de novembro de 2026",
+    "resumo": "A Insomnia nasceu em 2003, num quarto de faculdade na Pensilvânia, e hoje tem mais de 375 lojas nos EUA, no Canadá e no Reino Unido. Famosa pelo cookie quente de fim de noite, quer ser lembrada também em outras horas. Pra isso, trocou a lua desenhada do logo por uma foto: um cookie de verdade, mordido até virar meia-lua.",
+    "linha": [
+      {
+        "ano": "2003",
+        "texto": "Seth Berkowitz cria o negócio no dormitório da Universidade da Pensilvânia"
+      },
+      {
+        "ano": "2018",
+        "texto": "A Krispy Kreme compra a fatia majoritária"
+      },
+      {
+        "ano": "2024",
+        "texto": "O controle passa pra Mistral Equity Partners e Verlinvest"
+      },
+      {
+        "ano": "2025",
+        "texto": "A Krispy Kreme vende os 34% que restavam"
+      },
+      {
+        "ano": "2026",
+        "texto": "Chega a identidade da &Walsh, com a lua em foto"
+      }
+    ],
+    "antes": "Uma lua em forma de cookie, desenhada, ao lado do roxo da marca. Contava a ideia de comer doce de madrugada, mas em ilustração.",
+    "depois": "A lua agora é a foto de um cookie com pedaços de chocolate derretido, comido pela metade. Uma versão vetorial fica de apoio pros tamanhos pequenos e pra impressão difícil. Entram letras arredondadas e gordinhas, e os marrons de massa de cookie se juntam ao roxo de fim de noite.",
+    "conceito": [
+      {
+        "titulo": "O produto é o símbolo",
+        "texto": "Em vez de representar o cookie, a marca mostra o cookie. O apetite chega antes da leitura."
+      },
+      {
+        "titulo": "A mordida desenha a lua",
+        "texto": "O formato não vem do computador, vem de uma mordida. Noite e produto cabem na mesma imagem."
+      },
+      {
+        "titulo": "O que ficou",
+        "texto": "A lua de cookie, a caixa no estilo pizza, o roxo e o cookie com pedaços de chocolate foram mantidos. O resto pôde mudar."
+      },
+      {
+        "titulo": "Conforto no lugar do açúcar",
+        "texto": "Numa pesquisa qualitativa com geração Z e millennials, 75% disseram pedir pelo conforto, e não pela dose de açúcar. Daí a promessa única: Always Warm, sempre quentinho."
+      }
+    ],
+    "licao": "Foto em logo é aposta arriscada, porque perde força em tamanho pequeno. A Insomnia resolveu com sistema: foto onde o apetite manda, vetor onde a técnica exige. Um bom símbolo pode ter mais de uma versão.",
+    "exercicio": [
+      "Se uma marca que você admira trocasse o símbolo por uma foto, que momento do produto contaria a história inteira?",
+      "Faça a lista das quatro coisas que a sua marca não pode perder. O que sobrou fora dela está livre pra mudar.",
+      "Reduza o seu logo ao tamanho de um ícone de aba. O que ainda dá pra reconhecer?"
+    ],
+    "nota": "O Brand New resenhou a identidade em 30 de novembro, com o título The Warm Side of the Moon. O texto completo é só pra assinantes.",
+    "links": [
+      {
+        "rotulo": "Creative Boom: a lua em foto",
+        "url": "https://www.creativeboom.com/news/walsh-takes-a-bite-out-of-the-moon-for-insomnia-cookies/"
+      },
+      {
+        "rotulo": "QSR Magazine: história e estratégia",
+        "url": "https://www.qsrmagazine.com/story/insomnia-cookies-has-new-look-and-bigger-vision-for-the-future/"
+      },
+      {
+        "rotulo": "Brand New: a resenha",
+        "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_insomnia_cookies_by_walsh.php"
+      }
+    ],
+    "imagem": {
+      "url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/ead05df7-3e3b-4437-93b7-4a0af3dcfdfa/Logo_a_boa_Insomnia.webp?t=1796942606",
+      "alt": "Nova identidade da Insomnia Cookies, com o cookie mordido em forma de meia-lua"
+    }
+  },
+  "mood": {
+    "tema": "A mão aparece",
+    "intro": "O que liga as referências da semana é a marca de quem fez: óleo derramado na mesa, pena cortada à mão, biscoito montado peça por peça. Num feed cheio de imagem lisinha, o rastro humano chama atenção.",
+    "paleta": {
+      "nome": "Mesa de trabalho",
+      "nota": "Tons montados na tela a partir das descrições das referências. São aproximações, não códigos oficiais de nenhuma marca.",
+      "cores": [
+        {
+          "nome": "Preto de anúncio",
+          "hex": "#141414"
+        },
+        {
+          "nome": "Amarelo de pote (aprox.)",
+          "hex": "#F5C400"
+        },
+        {
+          "nome": "Óleo de pimenta (aprox.)",
+          "hex": "#C8451B"
+        },
+        {
+          "nome": "Gengibre assado (aprox.)",
+          "hex": "#B5713A"
+        },
+        {
+          "nome": "Papel",
+          "hex": "#F3EBDD"
+        }
+      ]
+    },
+    "cards": [
+      {
+        "area": "Cor",
+        "titulo": "Tirar a cor também é escolha de cor",
+        "texto": "Pra contar que os produtos próprios não têm mais corante artificial, o Burger King e a AlmapBBDO fizeram a campanha toda em preto e branco, com fotos de Paulo Vainer.",
+        "dica": "Olhe a cor que todo mundo do setor usa e teste a ausência dela.",
+        "url": "https://www.meioemensagem.com.br/comunicacao/preto-e-branco-o-que-esta-por-tras-dos-anuncios-do-burger-king"
+      },
+      {
+        "area": "Tipografia",
+        "titulo": "A caneta certinha demais",
+        "texto": "Daniel Reeve, calígrafo de O Senhor dos Anéis, achou que a caneta-tinteiro deixava a letra de Bilbo arrumada demais e aprendeu a cortar as próprias penas. Pros orcs, usou uma ferramenta tosca e escreveu o pior que conseguiu.",
+        "dica": "Troque a ferramenta antes de trocar a fonte. O defeito pode ser a personalidade.",
+        "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226"
+      },
+      {
+        "area": "Fotografia",
+        "titulo": "Músico na rua, não no palco",
+        "texto": "A nova identidade da Filarmônica de Nova York, feita pela JKR, fotografa a orquestra no meio da cidade, com direito a tuba na Washington Square.",
+        "dica": "Antes do fundo infinito, pense na esquina de onde a pessoa veio.",
+        "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/"
+      },
+      {
+        "area": "Design gráfico",
+        "titulo": "Logo derramado na mesa",
+        "texto": "Pra marca de salsa Casa Macha, o estúdio Saint-Urbain derramou óleo de pimenta e tirou dali as letras do logotipo, com irregularidades que a equipe diz que não desenharia à mão.",
+        "dica": "Use o próprio produto como ferramenta de desenho e filme o processo.",
+        "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/"
+      },
+      {
+        "area": "Estilo artístico",
+        "titulo": "Uma rua comum, em biscoito",
+        "texto": "Pra marca de temperos Schwartz, a artista Michelle Wibowo montou uma rua britânica com prédio, sobrado, lixeira e van de entrega. Foram cerca de três semanas e 15 quilos de biscoito de gengibre.",
+        "dica": "O detalhe do bairro emociona mais que o cenário perfeito. Como seria a sua rua?",
+        "url": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street/"
+      },
+      {
+        "area": "Elementos gráficos",
+        "titulo": "O logo que virou barba",
+        "texto": "No Cavanheinz, da Heinz com a Africa Creative, bigode e costeletas desenham o contorno do escudo da marca. A ideia nasceu do vídeo de um influenciador que reclamava de sujar a barba com hambúrguer.",
+        "dica": "Apague o nome e a cor do logo. Se a forma ainda fala, ela pode ir pra qualquer lugar.",
+        "url": "https://www.b9.com.br/heinz-cavanheinz-barba-ketchup-africa-creative/"
+      }
+    ]
+  }
+}
